@@ -1,15 +1,21 @@
-# 生物雙人 PK Game v0.10.5
+# 生物雙人 PK Game v0.10.9
 
 七大題庫、169 題，雙人同台對戰。所有程式、題庫、圖示、動畫、合成音效與浮動控制中心均內嵌於 index.html，無須 CDN 或額外套件。
 
 ## GitHub Pages 部署
 
-1. 建立公開 repository，建議命名 `BIO-PK`。
+1. 建立公開 repository，建議命名 `Bio-PK`。
 2. 解壓縮 ZIP，將 **index.html、.nojekyll、README.md** 放在 repository 根目錄（不要多包一層資料夾）。
 3. Settings → Pages → Build and deployment → Deploy from a branch → main → /(root) → Save。
-4. 以 Pages 顯示的正式網址開啟網站。若 repository 名稱使用 BIO-PK，原入口帳號下的預期網址為 `https://pipipopo7410.github.io/BIO-PK/`（須完成部署才會生效）。
+4. 以 Pages 顯示的正式網址開啟網站。若 repository 名稱使用 Bio-PK，原入口帳號下的預期網址為 `https://pipipopo7410.github.io/Bio-PK/`（須完成部署才會生效）。
 
-## 本次更新
+## 本次更新（v0.10.9）
+
+- 移除戰線下方白色計時進度條，保留數字倒數。
+- 延長推掌動畫至約 0.86 秒，推至定位後稍作停留再淡出。
+- 保留 v0.10.8 的題庫與戰線修正：卵生增加蝌蚪選項、酵母菌為出芽及孢子繁殖複選、水平引信及放大炸彈。
+
+## 先前題庫更新
 
 - 依教師檢核調整內分泌、五界、植物界、動物界、無性生殖、養分與脊索動物門題庫。
 - 尿素、尿酸題停用爬蟲類選項；新增水與氯化亞鈷試紙。
