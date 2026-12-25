@@ -1,6 +1,6 @@
 /* Bio-PK isolated offline release. No automatic skipWaiting. */
 'use strict';
-const VERSION='0.13.0';
+const VERSION='0.13.1';
 const PREFIX='gg-bio-pk-offline:' + self.registration.scope + ':';
 const CACHE=PREFIX+VERSION;
 const files=['index.html','home-button.js','version.json','manifest.webmanifest','icon-192.png','icon-512.png'];
