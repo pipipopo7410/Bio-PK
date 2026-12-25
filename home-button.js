@@ -1,4 +1,4 @@
-/* 共用浮動控制中心 v2.0-b.4 | 2026-11-30 — Bio-PK 專屬安全重設整合 | release 0.12.0 */
+/* 共用浮動控制中心 v2.0-b.4 | 2026-11-30 — Bio-PK 專屬安全重設整合 | release 0.13.0 */
 (() => {
   'use strict';
   const script = document.currentScript;
@@ -15,7 +15,7 @@
   const official = location.origin === new URL(defaultHome).origin && /^\/Bio-PK\/(?:index\.html)?$/.test(location.pathname);
   // 單檔驗收版及本機測試專用；絕不允許未知正式網域／鏡像清除資料。
   const preview = document.documentElement.dataset.pkPreview === 'true' ||
-    (location.protocol === 'file:' && /\/BIO-PK-v0\.12\.0\.html$/.test(location.pathname)) ||
+    (location.protocol === 'file:' && /\/BIO-PK-v0\.13\.0\.html$/.test(location.pathname)) ||
     (['localhost','127.0.0.1'].includes(location.hostname) && /^\/Bio-PK\/(?:index\.html)?$/.test(location.pathname));
   const canReset = official || preview;
   const progressKeys = [preview ? 'gg-bio-pk-coverage-v1:preview' : 'gg-bio-pk-coverage-v1'];
