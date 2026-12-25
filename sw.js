@@ -1,6 +1,6 @@
 /* Bio-PK isolated offline release. No automatic skipWaiting. */
 'use strict';
-const VERSION='0.11.0';
+const VERSION='0.12.0';
 const PREFIX='gg-bio-pk-offline:' + self.registration.scope + ':';
 const CACHE=PREFIX+VERSION;
 const files=['index.html','home-button.js','version.json','manifest.webmanifest','icon-192.png','icon-512.png'];
@@ -31,3 +31,4 @@ self.addEventListener('fetch',event=>{
   const file=path===''||path==='index.html'?'index.html':files.includes(path)?path:null;
   if(file)event.respondWith((async()=>{const c=await caches.open(CACHE);const r=await c.match(url(file));if(r)return r;try{await fillCache();const repaired=await c.match(url(file));if(repaired)return repaired;}catch{}return new Response('離線資源不完整，請重新連線確認版本。',{status:503,headers:{'Content-Type':'text/plain; charset=utf-8'}});})());
 });
+
